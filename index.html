@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galaxy Mobile Store</title>
+<style>
+body{
+font-family:Arial,sans-serif;
+margin:0;
+background:#0f172a;
+color:white;
+}
+header{
+background:linear-gradient(90deg,#2563eb,#7c3aed,#ec4899);
+padding:20px;
+text-align:center;
+font-size:32px;
+font-weight:bold;
+}
+.hero{
+padding:60px 20px;
+text-align:center;
+}
+.hero h1{
+font-size:52px;
+}
+.hero span{
+color:gold;
+}
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+padding:40px;
+}
+.card{
+background:#1e293b;
+padding:20px;
+border-radius:20px;
+text-align:center;
+transition:0.3s;
+}
+.card:hover{
+transform:translateY(-10px);
+}
+.card img{
+width:100%;
+border-radius:15px;
+}
+button{
+background:linear-gradient(90deg,#2563eb,#ec4899);
+border:none;
+padding:12px 24px;
+border-radius:30px;
+color:white;
+cursor:pointer;
+font-weight:bold;
+}
+footer{
+text-align:center;
+padding:30px;
+background:#020617;
+}
+</style>
+</head>
+<body>
+
+<header>Galaxy Mobile Store</header>
+
+<section class="hero">
+<h1>Next Generation <span>Smartphones</span></h1>
+<p>Premium smartphones with stunning cameras and powerful performance.</p>
+<button onclick="alert('Welcome to Galaxy Mobile Store!')">Shop Now</button>
+</section>
+
+<section class="products">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=900&auto=format&fit=crop">
+<h2>iPhone Ultra</h2>
+<p>$999</p>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?q=80&w=900&auto=format&fit=crop">
+<h2>Galaxy X Pro</h2>
+<p>$899</p>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1580910051074-3eb694886505?q=80&w=900&auto=format&fit=crop">
+<h2>Pixel Vision</h2>
+<p>$799</p>
+<button>Buy Now</button>
+</div>
+</section>
+
+<footer>
+© 2026 Galaxy Mobile Store
+</footer>
+
+</body>
+</html>
